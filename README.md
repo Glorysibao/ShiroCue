@@ -19,6 +19,12 @@
 
 安装版和便携版都自带对应架构的 Electron 运行时，只需下载一种。共享服务接入只访问本机网关，能看到的历史取决于该服务返回的会话。
 
+## 只有 Codex 桌面客户端时
+
+本机有可独立运行的 Codex CLI 时，可以在「白铃调度」创建本地任务。要读取、控制或定时继续桌面客户端正在使用的共享会话，白铃和该客户端需要接入同一个本机 Codex App Server。可以用支持该功能的官方 Codex CLI 提供本机服务，端口不限于 4518。普通独立启动的桌面客户端无需接入白铃，但它的私有连接不能直接用于共享会话调度。
+
+[官方 Codex App Server 文档](https://learn.chatgpt.com/docs/app-server)
+
 ## 许可
 
 ShiroCue 原创部分由项目发布者按 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) 提供。用户协议和第三方许可证随发行包提供。
