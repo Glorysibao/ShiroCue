@@ -1,0 +1,27 @@
+﻿.scheduleControls {
+  gap: 12px;
+}
+
+.scheduleControls .scheduledAt {
+  height: 44px;
+  border-color: var(--outline);
+  padding-right: 9px;
+}
+
+.scheduleControls .scheduledAt:hover {
+  border-color: var(--minor);
+}
+
+.scheduleControls .scheduledAt:focus {
+  border-color: var(--brand);
+}
+
+.scheduleControls .scheduledAt::-webkit-calendar-picker-indicator {
+  border-radius: 6px;
+  padding: 5px;
+  opacity: 0.9;
+}
+
+.scheduleControls .scheduledAt::-webkit-calendar-picker-indicator:hover {
+  background-color: var(--soft);
+}

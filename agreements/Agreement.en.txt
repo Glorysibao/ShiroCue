@@ -1,0 +1,39 @@
+ShiroCue User Agreement
+Version 1.2.6    Publisher Glorysibao    27 December 2026
+
+1. License
+
+Glorysibao licenses the original ShiroCue application, artwork and accompanying documentation in this release, to the extent Glorysibao holds the relevant rights, under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
+
+You may install, run and copy ShiroCue for noncommercial purposes. You may also share unadapted copies for noncommercial purposes. When sharing, give reasonable credit to Glorysibao. Keep supplied copyright, license and disclaimer notices, links to the material and previous change notices. Link to the license and say whether you made changes. Do not imply endorsement.
+
+For example, an unchanged copy may be credited as follows.
+
+“ShiroCue 1.2.6 by Glorysibao. Unmodified. CC BY-NC-ND 4.0
+https://creativecommons.org/licenses/by-nc-nd/4.0/”
+
+You may make private adaptations for noncommercial purposes. The license does not authorize sharing adaptations or using the work primarily for commercial advantage or monetary compensation. Technical format changes needed to exercise the licensed rights do not by themselves make an adaptation. Do not add terms or technical measures that prevent others from exercising these rights. For other uses, obtain separate permission unless the law already permits them.
+
+2. Third parties and your content
+
+Electron, Chromium, open-source libraries, installer components and other third-party materials retain their own licenses. See LICENSE, LICENSES.chromium.html and THIRD-PARTY-NOTICES.txt in the application folder. The CC license does not change third-party permissions or grant patent or trademark rights. ShiroCue is independent of OpenAI and is not endorsed by it. Codex clients, accounts and services are subject to their providers’ terms.
+
+Your projects, prompts, conversations and outputs do not acquire this license simply because you use ShiroCue. Make sure you have permission to process them and follow the relevant service terms.
+
+3. Permissions and local records
+
+New projects and linked terminals default to full access. Commands may use the network and read or change files outside the project with your Windows account permissions. Check the folder, prompts and permissions before enabling automatic tasks. Back up important files. You can choose read-only or project write access in project settings. When you invoke Codex, relevant content may be sent to its provider according to your client and service settings.
+
+ShiroCue saves paths, prompts, run history, output and diagnostic information locally in FlowData. The portable edition keeps it next to the executable. The installed edition uses your local application data folder. Share a clean release package to avoid disclosing your data.
+
+A scheduled stop requests an interruption. It cannot undo completed work. Sleep, app exit, disconnection or client limitations can delay a stop or leave it unconfirmed. Check disconnected external runs in the original client.
+
+4. Legal terms
+
+To the extent permitted by law, the work is offered as is. The official CC legal code governs disclaimers and limitations of liability. Legal exceptions, limitations and non-waivable rights remain unaffected. This summary adds no conditions to the CC license. The official legal code governs any difference in license scope or interpretation.
+
+English legal code
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.en
+Simplified Chinese legal code
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.zh-hans
+

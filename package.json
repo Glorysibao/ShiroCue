@@ -1,0 +1,49 @@
+{
+  "name": "shirocue",
+  "productName": "白铃 ShiroCue",
+  "version": "1.2.6",
+  "author": "Glorysibao",
+  "license": "CC-BY-NC-ND-4.0",
+  "description": "白铃 ShiroCue · Windows 上的 Codex 项目任务调度器",
+  "private": true,
+  "main": "dist/main.cjs",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "tsc --noEmit && node scripts/translate.mjs",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "start": "npm run build && electron .",
+    "package": "npm run check && npm run build && node scripts/package.mjs",
+    "verify:desktop": "node tests/desktop.mjs",
+    "verify:icons": "node tests/icons.mjs",
+    "verify:cli": "node --import tsx tests/linked-cli.ts",
+    "verify:external": "node --import tsx tests/live-external.ts",
+    "verify:packaged": "node --import tsx tests/packaged.ts",
+    "verify:live": "node --import tsx tests/live-powershell.ts"
+  },
+  "dependencies": {
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@mui/material": "9.6.0",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "ws": "8.23.2"
+  },
+  "devDependencies": {
+    "@electron/asar": "4.3.4",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/ws": "8.18.2",
+    "electron": "45.8.2",
+    "esbuild": "0.28.2",
+    "pe-library": "2.0.3",
+    "png-to-ico": "3.0.2",
+    "resedit": "3.1.1",
+    "sharp": "0.34.5",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  },
+  "executableName": "ShiroCue"
+}

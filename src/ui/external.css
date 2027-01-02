@@ -1,0 +1,178 @@
+.extStart {
+  padding: var(--pad);
+  background: linear-gradient(112deg, var(--surface) 15%, var(--subtle));
+}
+.extSpot {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 15px;
+  color: var(--brandText);
+  background: var(--tint);
+}
+.extStart > .row:first-child {
+  gap: 16px;
+}
+.extStart h2 {
+  font-size: 18px;
+}
+.extStart p,
+.extStatus p,
+.extHints p {
+  font-size: 13px;
+  color: var(--secondary);
+  margin-top: 4px;
+}
+.extModes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 16px;
+}
+.extModes button {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  text-align: left;
+  color: var(--text);
+}
+.extModes button:hover,
+.extModes button:focus-visible {
+  background: var(--soft);
+  border-color: var(--brand);
+}
+.extModes button > svg:first-child,
+.extDue,
+.extStart .textBtn {
+  color: var(--brand);
+}
+.extModes button > svg:last-child {
+  color: var(--minor);
+}
+.extModes strong span {
+  font-size: 11px;
+  color: var(--brandText);
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--subtle);
+  font-weight: 500;
+}
+.extStatus {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 18px var(--pad);
+}
+.extStatus > .grow {
+  min-width: 230px;
+}
+.extStatus .extSpot {
+  color: var(--green);
+  background: var(--greenBg);
+}
+.extToolbar {
+  background: var(--soft);
+  padding: 6px var(--pad);
+  font-size: 13px;
+  color: var(--secondary);
+}
+.extLine,
+.extHint {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px var(--pad);
+  border-top: 1px solid var(--line);
+}
+.extLine .grow > .minor {
+  margin-top: 4px;
+}
+.extLine .grow > .row,
+.extHint strong {
+  min-width: 0;
+}
+.extHint strong {
+  display: block;
+  font-weight: 550;
+}
+.extHint .tileIcon {
+  color: var(--secondary);
+  background: var(--soft);
+}
+.extDue {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.extReview > .minor,
+.extReview > .row,
+.extHints > p,
+.extHints > .minor:not(.extHint) {
+  margin: 0 var(--pad) 16px;
+}
+.extTerminals {
+  margin-top: 10px;
+  color: var(--secondary);
+  font-size: 12.5px;
+}
+.extTerminals label,
+.extToolbar label {
+  cursor: pointer;
+}
+.extTaskNames {
+  max-height: 108px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.extDetails {
+  margin-top: 7px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--secondary);
+}
+.extDetails div {
+  padding: 4px 0 0;
+}
+@media (max-width: 1100px) {
+  .extModes button {
+    gap: 9px;
+    padding: 14px;
+  }
+  .extModes p {
+    font-size: 12.5px;
+  }
+  .extLine,
+  .extHint {
+    gap: 8px;
+  }
+}
+@media (max-width: 930px) {
+  .extModes {
+    gap: 10px;
+  }
+  .extModes button > svg:last-child {
+    display: none;
+  }
+  .extActions {
+    gap: 2px;
+  }
+}
+@media (max-height: 595px) {
+  .sideProjects {
+    display: none;
+  }
+  .side {
+    gap: 8px;
+    padding-bottom: 8px;
+  }
+  .side .navBtn {
+    min-height: 37px;
+  }
+}

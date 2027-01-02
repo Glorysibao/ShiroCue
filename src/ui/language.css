@@ -1,0 +1,52 @@
+.wordmark span {
+  margin-inline-end: 3px;
+  letter-spacing: 0.025em;
+}
+.languageSwitch {
+  app-region: no-drag;
+  -webkit-app-region: no-drag;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  border-radius: 16px;
+  padding: 4px 10px;
+  font:
+    550 12px/18px 'Segoe UI',
+    'Microsoft YaHei UI',
+    sans-serif;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--secondary);
+  cursor: pointer;
+}
+.languageSwitch:hover,
+.languageSwitch:focus-visible {
+  color: var(--brand);
+  border-color: var(--outline);
+  background-color: var(--surface);
+}
+html:lang(en) {
+  word-break: normal;
+}
+html:lang(en) .MuiButton-root {
+  padding-inline: 14px;
+}
+html:lang(en) .titlebar strong {
+  letter-spacing: -0.2px;
+}
+html:lang(en) .minor,
+html:lang(en) .callout {
+  line-height: 1.5;
+}
+@media (max-width: 990px) {
+  html:lang(en) .MuiButton-root {
+    font-size: 13px;
+    padding-inline: 11px;
+  }
+  html:lang(en) .top {
+    gap: 5px;
+  }
+  html:lang(en) .top h1 {
+    font-size: 21px;
+  }
+}
